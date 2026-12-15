@@ -1,0 +1,33 @@
+# Private environment and local tooling
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+.vscode/settings.json
+.ipynb_checkpoints/
+# Data and artifacts are private by default; keep directory placeholders only.
+data/**
+!data/**/
+!data/**/.gitkeep
+artifacts/**
+!artifacts/**/
+!artifacts/**/.gitkeep
+runs/
+# Media and model formats must never enter Git by accident.
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.HEIC
+*.mp4
+*.mov
+*.MOV
+*.wav
+*.pt
+*.pth
+*.onnx
+*.engine
+*.plan
+*.tflite

@@ -1,0 +1,30 @@
+{
+  "project_stage": "skeleton-only",
+  "hardware": {
+    "inference_device": "NVIDIA Jetson TX2",
+    "camera_device": "iPhone SE (2nd generation)",
+    "tx2_variant": null,
+    "jetpack_version": null,
+    "tensorrt_version": null,
+    "capture_method": null
+  },
+  "data": {
+    "source_to_review": "iNaturalist",
+    "region": null,
+    "species": [],
+    "license_policy": null,
+    "split_strategy": null
+  },
+  "model": {
+    "architecture": null,
+    "max_parameters": null,
+    "input_size": null,
+    "precision": null
+  },
+  "evaluation": {
+    "metrics": [],
+    "target_latency_ms": null,
+    "memory_budget_mb": null,
+    "unknown_or_no_bird_policy": null
+  }
+}

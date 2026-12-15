@@ -1,0 +1,3 @@
+# Intentionally empty: the scaffold uses Python's standard library only.
+# TODO(owner): select and pin dependencies after choosing the implementation.
+# Do not assume Codespaces x86 packages will run on the ARM64 Jetson TX2.
