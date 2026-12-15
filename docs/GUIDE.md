@@ -230,3 +230,15 @@ readers; put detailed workflow explanations here and historical ideas in
 `docs/guidance/`. Document only redacted decisions/results suitable for a public
 repository. Nothing in this guide authorizes automatic collection, model work,
 network exposure or publishing private information.
+
+
+## Optional private coursework reading map
+
+If you retain coursework for personal study, keep its reading map in the ignored
+local file `data/private/COURSEWORK_REFERENCE.md`. In Codespaces/VS Code, open that
+path with Quick Open after creating or privately transferring the note. It is not
+included in a fresh public clone and is not synchronized to a Codespace by Git.
+Do not commit personal coursework links, notebook contents, outputs or study data
+just to make the map available in the public project. Keep original implementation
+choices and course examples distinct; reading a reference does not select a model
+or authorize training. Follow the relevant course attribution and reuse terms.
