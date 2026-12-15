@@ -1,3 +1,4 @@
+# Commented historical guidance: docs/guidance/training_evaluation_reference.py
 """TODO(owner): define training after data and architecture decisions.
 
 No framework imports, weight downloads, optimizer, or training loop are included.

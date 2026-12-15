@@ -1,3 +1,4 @@
+# Commented historical guidance: docs/guidance/data_prep_reference.py
 """TODO(owner): implement licensed data collection, review, and leakage-aware splits.
 
 Do not fetch data automatically. Decide on taxa/region and license policy first.

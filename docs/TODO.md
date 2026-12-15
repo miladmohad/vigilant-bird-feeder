@@ -1,6 +1,8 @@
 # Owner's implementation checklist
 
 Every item is intentionally open. This scaffold makes no CNN or dataset choices.
+Optional [commented historical guidance](guidance/README.md) provides ideas only;
+it is not an implementation or a decision to use the earlier model.
 
 ## Establish constraints
 

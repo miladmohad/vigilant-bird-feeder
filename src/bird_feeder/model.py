@@ -1,3 +1,4 @@
+# Commented historical guidance: docs/guidance/model_reference.py
 """TODO(owner): choose and implement a CNN after measuring TX2 constraints.
 
 No architecture, parameter budget, pretrained weights, or input shape is selected.

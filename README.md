@@ -8,6 +8,10 @@ replaces the original AKASO EK7000 hardware plan.
 weights or bird data, train/fine-tune a model, evaluate a model, export a model,
 or connect to a camera. Those decisions and implementations are left to you.
 
+The [commented guidance](docs/guidance/README.md) preserves the earlier local draft
+for study. Its Python files contain comments only; model/dependency choices in
+those historical examples are not active configuration or a selected solution.
+
 ## Open and set up
 
 [Create a Codespace](https://codespaces.new/miladmohad/vigilant-bird-feeder)
@@ -51,6 +55,7 @@ data/raw/                      Ignored raw data
 data/processed/               Ignored derived data
 data/private/                 Ignored camera/private inputs
 artifacts/                     Ignored models and results
+docs/guidance/                 Comment-only historical reference and caveats
 docs/TODO.md                   Detailed owner implementation checklist
 docs/PRIVACY.md                Public/private boundary
 ```
@@ -94,6 +99,14 @@ Use coarse examples in public documentation rather than an installation location
 Store raw/private inputs under ignored folders. Review labels, duplicates,
 class balance and local-camera domain shift. Decide what negative/unknown images
 are needed before designing evaluation. See the checklist for remaining steps.
+
+## Study the earlier draft
+
+Start with [docs/guidance/README.md](docs/guidance/README.md) in Codespaces. It maps
+commented data-prep, model, training/evaluation, prediction, export and test ideas
+to the current TODOs, explains unchosen historical settings, and records what was
+and was not run. The previous data/configuration is excluded. Active entry points
+still raise `NotImplementedError`; setup still performs no ML work.
 
 ## What you implement next
 

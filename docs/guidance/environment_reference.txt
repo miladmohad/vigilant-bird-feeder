@@ -1,0 +1,13 @@
+# Historical environment reference only. Not a pip requirements file.
+# These were CPU development dependencies, not an ARM64 Jetson installation plan.
+# Review current versions, security updates, terms and target compatibility before selecting dependencies.
+# No package installation is wired to this file.
+# Earlier dependency declarations:
+# --extra-index-url https://download.pytorch.org/whl/cpu
+# torch==2.5.1+cpu
+# torchvision==0.20.1+cpu
+# Pillow==11.1.0
+# numpy==1.26.4
+# onnx==1.17.0
+# onnxruntime==1.20.1
+# ipykernel==6.29.5

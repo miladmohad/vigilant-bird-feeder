@@ -1,3 +1,4 @@
+# Commented historical guidance: docs/guidance/training_evaluation_reference.py
 """TODO(owner): define species, bird/no-bird, unknown-class and hardware evaluation."""
 
 def evaluate(config):
