@@ -12,6 +12,12 @@ The [commented guidance](docs/guidance/README.md) preserves the earlier local dr
 for study. Its Python files contain comments only; model/dependency choices in
 those historical examples are not active configuration or a selected solution.
 
+## Follow the builder’s guide
+
+Open [docs/GUIDE.md](docs/GUIDE.md) for the step-by-step roadmap, file navigation
+map, decisions to make, and checkpoints for each stage. The commented historical
+reference is separate study material; active implementations remain TODOs.
+
 ## Open and set up
 
 [Create a Codespace](https://codespaces.new/miladmohad/vigilant-bird-feeder)
@@ -55,6 +61,7 @@ data/raw/                      Ignored raw data
 data/processed/               Ignored derived data
 data/private/                 Ignored camera/private inputs
 artifacts/                     Ignored models and results
+docs/GUIDE.md                  Step-by-step builder guide and file map
 docs/guidance/                 Comment-only historical reference and caveats
 docs/TODO.md                   Detailed owner implementation checklist
 docs/PRIVACY.md                Public/private boundary

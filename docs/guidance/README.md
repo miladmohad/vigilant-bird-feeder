@@ -1,5 +1,8 @@
 # Commented guidance from the earlier draft
 
+For the main step-by-step workflow and where to edit, start with the
+[builder’s guide](../GUIDE.md). This folder is historical reference material.
+
 These files preserve the pre-correction code **as comments for study**, as requested.
 Every line in each Python reference begins with `#` or is blank: there are no
 executable statements, imports, model constructors, training loops or downloads
